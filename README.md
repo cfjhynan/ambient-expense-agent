@@ -33,7 +33,7 @@ flowchart TD
 ## Project Structure
 
 ```text
-Ambient_Expense_Agent/
+ambient-expense-agent/
 ├── app/                           # Ambient HTTP / A2A serving & local file-trigger layer
 │   ├── app_utils/                 # A2A routes & shared session/artifact services
 │   ├── fast_api_app.py            # FastAPI Pub/Sub trigger/resume server on port 8080
