@@ -52,12 +52,12 @@ ambient-expense-agent/
 │   ├── integration/               # Streaming, FastAPI SSE & A2A end-to-end tests
 │   └── unit/                      # 36 deterministic unit tests (workflow, Pub/Sub, watcher, PDF, audit)
 ├── .env.example                   # Environment template (copy to .env and set GEMINI_API_KEY)
+├── agents-cli-manifest.yaml       # CLI project manifest (targets expense_agent/)
 ├── Dockerfile                     # Container build for FastAPI/A2A serving
 ├── GEMINI.md                      # AI-assisted development guide
 ├── Makefile                       # Shortcuts for serve, watch, playground, test, eval, and lint
-├── README.md                      # Project documentation
-├── agents-cli-manifest.yaml       # CLI project manifest (targets expense_agent/)
 ├── pyproject.toml                 # Dependencies & tooling config
+├── README.md                      # Project documentation
 └── uv.lock                        # Reproducible dependency lockfile
 ```
 
